@@ -1,0 +1,36 @@
+{
+    "invoiceType": "Sale Invoice",
+    "invoiceDate": "2026-03-02",
+    "sellerNTNCNIC": "3820150225923",
+    "sellerBusinessName": "Ahmad and Co",
+    "sellerProvince": "Punjab",
+    "sellerAddress": "Lahore",
+    "buyerNTNCNIC": "3710505701479",
+    "buyerBusinessName": "FERTILIZER MANUFAC IRS NEW",
+    "buyerProvince": "Sindh",
+    "buyerAddress": "Karachi",
+    "invoiceRefNo": "0",
+    "scenarioId": "SN008",
+    "buyerRegistrationType": "Unregistered",
+    "items": [
+        {
+            "hsCode": "0101.2100",
+            "productDescription": "test",
+            "rate": "18%",
+            "uoM": "Numbers, pieces, units",
+            "quantity": 100,
+            "totalValues": 145,
+            "valueSalesExcludingST": 1000,
+            "fixedNotifiedValueOrRetailPrice": 1000,
+            "salesTaxApplicable": 180,
+            "salesTaxWithheldAtSource": 0,
+            "extraTax": 0,
+            "furtherTax": 0,
+            "sroScheduleNo": "",
+            "fedPayable": 0,
+            "discount": 0,
+            "saleType": "3rd Schedule Goods",
+            "sroItemSerialNo": ""
+        }
+    ]
+}
